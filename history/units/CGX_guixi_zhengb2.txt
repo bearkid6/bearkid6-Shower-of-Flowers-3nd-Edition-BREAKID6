@@ -1,18 +1,20 @@
 army = {
 		name = "国民革命军第16集团军"
+		leader = 50101
 		location = 5383
                 expeditionary_owner = CGX
 		regiment = { type = hq_brigade name = "国民革命军第16集团军军司令部" historical_model = 0 }
 		regiment = { type = cavalry_brigade name = "司令部守备部队" strength = 20 historical_model = 0 }
                 regiment = { type = artillery_brigade name = "国民革命军第16集团军山炮团" experience = 25 strength = 20 historical_model = 3 }
-}
 		corps = {
 			name = "第46军"
+			leader = 50142
 			location = 5383
                         expeditionary_owner = CGX
 			regiment = { type = hq_brigade name = "第46军司令部" historical_model = 0 }
 			division= {
 				name = "国民革命军第175师"
+				leader = 4000149
 				location = 5383
                                 expeditionary_owner = CGX
 				regiment = { type = infantry_brigade name = "第526旅" historical_model = 0 }
@@ -20,6 +22,7 @@ army = {
 			}
 			division= {
 				name = "国民革命军新编19师"
+				leader = 4000152
 				location = 5383
                                 expeditionary_owner = CGX
 				regiment = { type = militia_brigade historical_model = 0 }
@@ -46,21 +49,24 @@ army = {
 				regiment = { type = infantry_brigade historical_model = 0 }
 		}
 	}
+}
 army = {
 		name = "国民革命军第11集团军"
+		leader = 50182
 		location = 5383
                 expeditionary_owner = CGX
 		regiment = { type = hq_brigade name = "国民革命军第11集团军军司令部" historical_model = 0 }
 		regiment = { type = cavalry_brigade name = "司令部守备部队" strength = 20 historical_model = 0 }
                 regiment = { type = artillery_brigade name = "国民革命军第11集团军山炮团" experience = 25 strength = 20 historical_model = 3 }
-}
 		corps = {
 			name = "第84军"
+			leader = 4000150
 			location = 5383
                         expeditionary_owner = CGX
 			regiment = { type = hq_brigade name = "第84军司令部" historical_model = 0 }
 			division= {
 				name = "国民革命军第131师"
+				leader = 50143
 				location = 5383
                                 expeditionary_owner = CGX
 				regiment = { type = infantry_brigade historical_model = 0 }
@@ -68,6 +74,7 @@ army = {
 			}
 			division= {
 				name = "国民革命军第188师"
+				leader = 4000155
 				location = 5383
                                 expeditionary_owner = CGX
 				regiment = { type = militia_brigade historical_model = 0 }
@@ -75,12 +82,13 @@ army = {
                         }
 			division= {
 				name = "国民革命军第189师"
+				leader = 4000151
 				location = 5383
                                 expeditionary_owner = CGX
 				regiment = { type = militia_brigade historical_model = 0 }
 				regiment = { type = militia_brigade historical_model = 0 }
                                 regiment = { type = infantry_brigade historical_model = 0 }
-				regiment = { type = infantry_brigade historical_model = 0 
+				regiment = { type = infantry_brigade historical_model = 0 }
 		}
 	}
              	corps = {
@@ -96,3 +104,4 @@ army = {
 				regiment = { type = infantry_brigade historical_model = 0 }
 		}
 	}		
+}

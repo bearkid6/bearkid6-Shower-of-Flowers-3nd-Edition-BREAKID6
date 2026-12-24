@@ -497,6 +497,153 @@ country_event = {
 		name = "EVTOPTB1000325"
 		ai_chance = { factor = 30 }
 		war = { target = CHI }
+		any_country = {
+			limit = { tag = THIS tag = CGX }
+			CHI = { kill_leader = 4001085 }
+			CHI = { kill_leader = 4001086 }
+			CHI = { kill_leader = 4001087 }
+			CHI = { kill_leader = 4001088 }
+			CHI = { kill_leader = 4001089 }
+			CHI = { kill_leader = 4001090 }
+			CHI = { kill_leader = 4001091 }
+			CHI = { kill_leader = 4001092 }
+			CHI = { kill_leader = 4001093 }
+			CHI = { kill_leader = 4001094 }
+			CHI = { kill_leader = 4001095 }
+			CHI = { kill_leader = 4001096 }
+			CHI = { kill_leader = 4001097 }
+			CHI = { kill_leader = 4001098 }
+			CHI = { kill_leader = 4001099 }
+			CHI = { kill_leader = 4001100 }
+			CHI = { kill_leader = 4001101 }
+			CHI = { kill_leader = 4001102 }
+			CHI = { kill_leader = 4001103 }
+			CHI = { kill_leader = 4001104 }
+			CHI = { kill_leader = 4001105 }
+			CHI = { kill_leader = 4001106 }
+			CHI = { kill_leader = 4001107 }
+			CHI = { kill_leader = 4001108 }
+			CHI = { kill_leader = 4001109 }
+			CHI = { kill_leader = 4001110 }
+			CHI = { kill_leader = 4001111 }
+			CHI = { kill_leader = 4001112 }
+		}
+		any_country = {
+			limit = { tag = THIS tag = CSX }
+			CHI = { kill_leader = 4001113 }
+			CHI = { kill_leader = 4001114 }
+			CHI = { kill_leader = 4001115 }
+			CHI = { kill_leader = 4001116 }
+			CHI = { kill_leader = 4001117 }
+			CHI = { kill_leader = 4001118 }
+			CHI = { kill_leader = 4001119 }
+			CHI = { kill_leader = 4001120 }
+			CHI = { kill_leader = 4001121 }
+			CHI = { kill_leader = 4001122 }
+			CHI = { kill_leader = 4001123 }
+			CHI = { kill_leader = 4001124 }
+			CHI = { kill_leader = 4001125 }
+			CHI = { kill_leader = 4001126 }
+			CHI = { kill_leader = 4001127 }
+			CHI = { kill_leader = 4001128 }
+			CHI = { kill_leader = 4001129 }
+		}
+		any_country = {
+			limit = { tag = THIS tag = CSY }
+			CHI = { kill_leader = 4001130 }
+			CHI = { kill_leader = 4001131 }
+			CHI = { kill_leader = 4001132 }
+			CHI = { kill_leader = 4001133 }
+			CHI = { kill_leader = 4001134 }
+			CHI = { kill_leader = 4001135 }
+			CHI = { kill_leader = 4001136 }
+			CHI = { kill_leader = 4001137 }
+			CHI = { kill_leader = 4001138 }
+			CHI = { kill_leader = 4001139 }
+			CHI = { kill_leader = 4001140 }
+			CHI = { kill_leader = 4001141 }
+			CHI = { kill_leader = 4001142 }
+			CHI = { kill_leader = 4001143 }
+		}
+		any_country = {
+			limit = { tag = THIS tag = CJC }
+			CHI = { kill_leader = 4001144 }
+			CHI = { kill_leader = 4001145 }
+			CHI = { kill_leader = 4001146 }
+			CHI = { kill_leader = 4001147 }
+			CHI = { kill_leader = 4001148 }
+			CHI = { kill_leader = 4001149 }
+			CHI = { kill_leader = 4001150 }
+			CHI = { kill_leader = 4001151 }
+			CHI = { kill_leader = 4001152 }
+			CHI = { kill_leader = 4001153 }
+			CHI = { kill_leader = 4001154 }
+			CHI = { kill_leader = 4001155 }
+			CHI = { kill_leader = 4001156 }
+			CHI = { kill_leader = 4001157 }
+			CHI = { kill_leader = 4001158 }
+			CHI = { kill_leader = 4001159 }
+		}
+		any_country = {
+			limit = { tag = THIS tag = CSD }
+			CHI = { kill_leader = 4001160 }
+			CHI = { kill_leader = 4001161 }
+			CHI = { kill_leader = 4001162 }
+			CHI = { kill_leader = 4001163 }
+			CHI = { kill_leader = 4001164 }
+			CHI = { kill_leader = 4001165 }
+			CHI = { kill_leader = 4001166 }
+			CHI = { kill_leader = 4001167 }
+		}
+		any_country = {
+			limit = { tag = THIS tag = CYN }
+			CHI = { kill_leader = 4001168 }
+			CHI = { kill_leader = 4001169 }
+			CHI = { kill_leader = 4001170 }
+			CHI = { kill_leader = 4001171 }
+			CHI = { kill_leader = 4001172 }
+			CHI = { kill_leader = 4001173 }
+			CHI = { kill_leader = 4001174 }
+			CHI = { kill_leader = 4001175 }
+			CHI = { kill_leader = 4001176 }
+			CHI = { kill_leader = 4001177 }
+			CHI = { kill_leader = 4001178 }
+			CHI = { kill_leader = 4001179 }
+			CHI = { kill_leader = 4001180 }
+			CHI = { kill_leader = 4001181 }
+			CHI = { kill_leader = 4001182 }
+			CHI = { kill_leader = 4001183 }
+			CHI = { kill_leader = 4001184 }
+			CHI = { kill_leader = 4001185 }
+			CHI = { kill_leader = 4001186 }
+			CHI = { kill_leader = 4001187 }
+			CHI = { kill_leader = 4001188 }
+		}
+		any_country = {
+			limit = { tag = THIS tag = CNM }
+			CHI = { kill_leader = 4001189 }
+			CHI = { kill_leader = 4001190 }
+			CHI = { kill_leader = 4001191 }
+			CHI = { kill_leader = 4001192 }
+			CHI = { kill_leader = 4001193 }
+			CHI = { kill_leader = 4001194 }
+			CHI = { kill_leader = 4001195 }
+		}
+		any_country = {
+			limit = { tag = THIS tag = CQM }
+			CHI = { kill_leader = 4001196 }
+			CHI = { kill_leader = 4001197 }
+			CHI = { kill_leader = 4001198 }
+			CHI = { kill_leader = 4001199 }
+			CHI = { kill_leader = 4001200 }
+			CHI = { kill_leader = 4001201 }
+			CHI = { kill_leader = 4001202 }
+			CHI = { kill_leader = 4001203 }
+			CHI = { kill_leader = 4001204 }
+			CHI = { kill_leader = 4001205 }
+			CHI = { kill_leader = 4001206 }
+			CHI = { kill_leader = 4001207 }
+		}
 		set_country_flag = 1000315civil_war
 	}
 }

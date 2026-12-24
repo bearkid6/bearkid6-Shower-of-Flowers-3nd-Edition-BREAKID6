@@ -52,7 +52,7 @@ amphibious = {
 	}
 	urban = {
 		attack = 0.15
-		defence = -0.10
+		defence = 0.15
 	}
 	mountain = {
 		attack = 0.50

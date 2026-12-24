@@ -39,9 +39,10 @@ diplomatic_decisions = 	{
 		}
 		effect = {
 			set_country_flag = GUIXIZB2
-			country_event = 300001
+			country_event = 3000001
 		}
 		ai_will_do = {
 			factor = 1
 		}
 	}
+}
