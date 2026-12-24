@@ -105,7 +105,40 @@ country_event = {
 	picture = "CHI_flag"
 	option = {
 		name = "他要是敢来，我就拿飞机大炮欢迎他"
-                CHI = { country_event = 3100104 } 
+                CHI = { country_event = 3100104 }
+		CHI = { kill_leader = 4001052 }
+		CHI = { kill_leader = 4001053 }
+		CHI = { kill_leader = 4001054 }
+		CHI = { kill_leader = 4001055 }
+		CHI = { kill_leader = 4001056 }
+		CHI = { kill_leader = 4001057 }
+		CHI = { kill_leader = 4001058 }
+		CHI = { kill_leader = 4001059 }
+		CHI = { kill_leader = 4001060 }
+		CHI = { kill_leader = 4001061 }
+		CHI = { kill_leader = 4001062 }
+		CHI = { kill_leader = 4001063 }
+		CHI = { kill_leader = 4001064 }
+		CHI = { kill_leader = 4001065 }
+		CHI = { kill_leader = 4001066 }
+		CHI = { kill_leader = 4001067 }
+		CHI = { kill_leader = 4001068 }
+		CHI = { kill_leader = 4001069 }
+		CHI = { kill_leader = 4001070 }
+		CHI = { kill_leader = 4001071 }
+		CHI = { kill_leader = 4001072 }
+		CHI = { kill_leader = 4001073 }
+		CHI = { kill_leader = 4001074 }
+		CHI = { kill_leader = 4001075 }
+		CHI = { kill_leader = 4001076 }
+		CHI = { kill_leader = 4001077 }
+		CHI = { kill_leader = 4001078 }
+		CHI = { kill_leader = 4001079 }
+		CHI = { kill_leader = 4001080 }
+		CHI = { kill_leader = 4001081 }
+		CHI = { kill_leader = 4001082 }
+		CHI = { kill_leader = 4001083 }
+		CHI = { kill_leader = 4001084 } 
                 national_unity = 5
                 relation = { who = CHI value = -100 }
                 ai_chance = { factor = 0 }

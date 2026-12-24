@@ -24,7 +24,7 @@ country_event = {
          picture = "SOV armed forces"
          option = {
                  name = "组建"
-                 load_oob = "CHI_SOV_SupportA.txt"}
+                 load_oob = "CHI_SOV_SupportA.txt"
                  remove_brigade = "国民革命军第1旅"
 		 remove_brigade = "国民革命军第2旅"
 		 remove_brigade = "国民革命军第232旅"
@@ -47,9 +47,10 @@ country_event = {
                  remove_brigade = "国民革命军第151旅"
                  remove_brigade = "国民革命军第153旅"
         }
+}
 
 #组建美械师
-country_enent = {
+country_event = {
          id = 552
          is_triggered_only = yes
          title = "建立美械师"
@@ -105,7 +106,7 @@ country_event = {
          picture = "German armed forces"
          option = {
                  name = "组建"
-                 load_oob="CHI_QinNianJun.txt.txt"             
+                 load_oob="CHI_QinNianJun.txt"             
         } 
 }
 

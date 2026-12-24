@@ -286,7 +286,7 @@
 	}
 }
 4000794 = {
-	name = "¸¶ÖÙ·¼"
+	name = "¸µÖÙ·¼"
 	country = CHI
 	type = land
 	skill = 2
@@ -377,7 +377,7 @@
 	loyalty = 0.00
 	picture = L50001
 	history = {
-		1939.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50002 = {
@@ -468,7 +468,7 @@
 	loyalty = 0.00
 	picture = L50010
 	history = {
-		1940.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50014 = {
@@ -482,7 +482,7 @@
 	add_trait = offensive_doctrine
 	add_trait = believed_general
 	history = {
-		1930.1.1 = { rank = 1 }
+		1937.10.1 = { rank = 1 }
 		1940.1.1 = { rank = 2 }
 	}
 }
@@ -509,7 +509,7 @@
 	picture = L50016
 	add_trait = offensive_doctrine
 	history = {
-		1938.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1944.1.1 = { rank = 2 }
 	}
 }
@@ -537,7 +537,7 @@
 	picture = L50018
 	add_trait = offensive_doctrine
 	history = {
-		1941.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50019 = {
@@ -549,7 +549,7 @@
 	loyalty = 0.00
 	picture = L50019
 	history = {
-		1943.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50022 = {
@@ -574,7 +574,7 @@
 	loyalty = 0.00
 	picture = L50023
 	history = {
-		1938.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50025 = {
@@ -629,7 +629,7 @@
 	loyalty = 0.00
 	picture = L50033
 	history = {
-		1939.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50034 = {
@@ -682,7 +682,7 @@
 	loyalty = 0.00
 	picture = L50037
 	history = {
-		1939.1.1 = { rank = 1 }
+		1937.7.1 = { rank = 1 }
 		1943.1.1 = { rank = 2 }
 	}
 }
@@ -721,7 +721,7 @@
 	picture = L50040
 	add_trait = trickster
 	history = {
-		1930.1.1 = { rank = 1 }
+		1939.1.1 = { rank = 1 }
 		1939.1.1 = { rank = 2 }
 	}
 }
@@ -762,7 +762,7 @@
 	picture = L50043
 	add_trait = defensive_doctrine
 	history = {
-		1938.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50044 = {
@@ -829,7 +829,7 @@
 	add_trait = defensive_doctrine
 	add_trait = sincere_seeker
 	history = {
-		1980.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50050 = {
@@ -881,7 +881,7 @@
 	loyalty = 0.00
 	picture = L50054
 	history = {
-		1938.1.1 = { rank = 1 }
+		1937.1.1 = { rank = 1 }
 	}
 }
 50055 = {
@@ -905,7 +905,7 @@
 	loyalty = 0.00
 	picture = L50056
 	history = {
-		1943.1.1 = { rank = 1 }
+		1937.1.1 = { rank = 1 }
 	}
 }
 50057 = {
@@ -983,7 +983,7 @@
 	loyalty = 0.00
 	picture = L50063
 	history = {
-		1938.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50064 = {
@@ -1049,7 +1049,7 @@
 	loyalty = 0.00
 	picture = L50068
 	history = {
-		1939.1.1 = { rank = 1 }
+		1937.1.1 = { rank = 1 }
 	}
 }
 50069 = {
@@ -1089,7 +1089,7 @@
 	loyalty = 0.00
 	picture = L50071
 	history = {
-		1941.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1945.1.1 = { rank = 0 }
 	}
 }
@@ -1129,7 +1129,7 @@
 	picture = L50075
 	add_trait = defensive_doctrine
 	history = {
-		1942.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50076 = {
@@ -1170,7 +1170,7 @@
 	loyalty = 0.00
 	picture = L50078
 	history = {
-		1939.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50079 = {
@@ -1209,7 +1209,7 @@
 	loyalty = 0.00
 	picture = L50081
 	history = {
-		1940.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1944.1.1 = { rank = 2 }
 	}
 }
@@ -1265,7 +1265,7 @@
 	loyalty = 0.00
 	picture = L50088
 	history = {
-		1943.1.1 = { rank = 1 }
+		1939.1.1 = { rank = 1 }
 		1945.1.1 = { rank = 2 }
 	}
 }
@@ -1305,7 +1305,7 @@
 	loyalty = 0.00
 	picture = L50093
 	history = {
-		1937.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1942.1.1 = { rank = 0 }
 	}
 }
@@ -1373,7 +1373,7 @@
 	loyalty = 0.00
 	picture = L50099
 	history = {
-		1938.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1941.1.1 = { rank = 2 }
 	}
 }
@@ -1388,7 +1388,7 @@
 	add_trait = winter_specialist
 	add_trait = trickster
 	history = {
-		1940.1.1 = { rank = 1 }
+		1939.1.1 = { rank = 1 }
 		1942.1.1 = { rank = 2 }
 	}
 }
@@ -1401,7 +1401,7 @@
 	loyalty = 0.00
 	picture = L50103
 	history = {
-		1938.1.1 = { rank = 1 }
+		1937.1.1 = { rank = 1 }
 	}
 }
 50104 = {
@@ -1479,7 +1479,7 @@
 	picture = L50110
 	add_trait = engineer
 	history = {
-		1939.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1941.1.1 = { rank = 2 }
 	}
 }
@@ -1524,7 +1524,7 @@
 	loyalty = 0.00
 	picture = L50114
 	history = {
-		1940.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50115 = {
@@ -1606,7 +1606,7 @@
 	add_trait = offensive_doctrine
 	add_trait = believed_general
 	history = {
-		1943.1.1 = { rank = 1 }
+		1937.1.1 = { rank = 1 }
 	}
 }
 50121 = {
@@ -1672,7 +1672,7 @@
 	picture = L50125
 	add_trait = logistics_wizard
 	history = {
-		1939.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1941.1.1 = { rank = 2 }
 	}
 }
@@ -1685,7 +1685,7 @@
 	loyalty = 0.00
 	picture = L50126
 	history = {
-		1943.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1945.1.1 = { rank = 2 }
 	}
 }
@@ -1698,7 +1698,7 @@
 	loyalty = 0.00
 	picture = L50128
 	history = {
-		1939.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1941.1.1 = { rank = 2 }
 	}
 }
@@ -1712,7 +1712,7 @@
 	picture = L50129
 	add_trait = offensive_doctrine
 	history = {
-		1941.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50130 = {
@@ -1725,7 +1725,7 @@
 	picture = L50130
 	add_trait = trickster
 	history = {
-		1940.1.1 = { rank = 1 }
+		1938.1.1 = { rank = 1 }
 	}
 }
 50131 = {
@@ -1767,7 +1767,7 @@
 	add_trait = defensive_doctrine
 	add_trait = believed_general
 	history = {
-		1940.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50136 = {
@@ -1780,7 +1780,7 @@
 	picture = L50136
 	add_trait = offensive_doctrine
 	history = {
-		1938.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1940.1.1 = { rank = 2 }
 	}
 }
@@ -1885,7 +1885,7 @@
 	picture = L50148
 	add_trait = winter_specialist
 	history = {
-		1939.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1940.1.1 = { rank = 2 }
 	}
 }
@@ -1956,7 +1956,7 @@
 	loyalty = 0.00
 	picture = L50153
 	history = {
-		1939.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50154 = {
@@ -1970,7 +1970,7 @@
 	add_trait = serious_general
 	add_trait = believed_general
 	history = {
-		1938.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 2 }
 		1940.1.1 = { rank = 2 }
 	}
 }
@@ -2079,7 +2079,7 @@
 	loyalty = 0.00
 	picture = L50168
 	history = {
-		1940.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50169 = {
@@ -2106,7 +2106,7 @@
 	loyalty = 0.00
 	picture = L50170
 	history = {
-		1944.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1946.1.1 = { rank = 2 }
 	}
 }
@@ -2149,7 +2149,7 @@
 	loyalty = 0.00
 	picture = L50176
 	history = {
-		1938.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50177 = {
@@ -2161,7 +2161,7 @@
 	loyalty = 0.00
 	picture = L50177
 	history = {
-		1942.1.1 = { rank = 1 }
+		1938.1.1 = { rank = 1 }
 	}
 }
 50178 = {
@@ -2199,7 +2199,7 @@
 	loyalty = 0.00
 	picture = L50180
 	history = {
-		1938.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1940.1.1 = { rank = 2 }
 	}
 }
@@ -2263,7 +2263,7 @@
 	loyalty = 0.00
 	picture = L50187
 	history = {
-		1938.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1946.1.1 = { rank = 0 }
 	}
 }
@@ -2276,7 +2276,7 @@
 	loyalty = 0.00
 	picture = L50188
 	history = {
-		1941.1.1 = { rank = 1 }
+		1937.1.1 = { rank = 1 }
 		1944.1.1 = { rank = 2 }
 	}
 }
@@ -2303,7 +2303,7 @@
 	loyalty = 0.00
 	picture = L50190
 	history = {
-		1937.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1939.1.1 = { rank = 2 }
 	}
 }
@@ -2413,7 +2413,7 @@
 	picture = L50199
 	add_trait = offensive_doctrine
 	history = {
-		1937.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50200 = {
@@ -2425,7 +2425,7 @@
 	loyalty = 0.00
 	picture = L50200
 	history = {
-		1938.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1942.1.1 = { rank = 2 }
 	}
 }
@@ -2451,7 +2451,7 @@
 	loyalty = 0.00
 	picture = L50202
 	history = {
-		1937.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50203 = {
@@ -2463,7 +2463,7 @@
 	loyalty = 0.00
 	picture = L50203
 	history = {
-		1939.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50204 = {
@@ -2534,7 +2534,7 @@
 	loyalty = 0.00
 	picture = L50210
 	history = {
-		1942.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1943.1.1 = { rank = 2 }
 	}
 }
@@ -2559,7 +2559,7 @@
 	loyalty = 0.00
 	picture = L50213
 	history = {
-		1938.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1946.1.1 = { rank = 0 }
 	}
 }
@@ -2572,7 +2572,7 @@
 	loyalty = 0.00
 	picture = L50214
 	history = {
-		1937.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1940.1.1 = { rank = 2 }
 	}
 }
@@ -2600,7 +2600,7 @@
 	picture = L50219
 	add_trait = defensive_doctrine
 	history = {
-		1930.1.1 = { rank = 1 }
+		1930.1.1 = { rank = 2 }
 		1938.1.1 = { rank = 2 }
 		1938.1.1 = { rank = 0 }
 	}
@@ -2616,7 +2616,7 @@
 	add_trait = defensive_doctrine
 	add_trait = winter_specialist
 	history = {
-		1938.1.1 = { rank = 1 }
+		1937.1.1 = { rank = 1 }
 	}
 }
 50221 = {
@@ -2628,7 +2628,7 @@
 	loyalty = 0.00
 	picture = L50221
 	history = {
-		1945.1.1 = { rank = 1 }
+		1938.1.1 = { rank = 1 }
 	}
 }
 50222 = {
@@ -2720,7 +2720,7 @@
 	loyalty = 0.00
 	picture = L50231
 	history = {
-		1930.1.1 = { rank = 1 }
+		1939.1.1 = { rank = 1 }
 	}
 }
 50234 = {
@@ -2775,7 +2775,7 @@
 	}
 }
 50241 = {
-	name = "Ã«±üÎÄ"
+	name = "Ã«±þÎÄ"
 	country = CHI
 	type = land
 	skill = 1
@@ -2784,7 +2784,7 @@
 	picture = L50241
 	add_trait = logistics_wizard
 	history = {
-		1938.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1942.1.1 = { rank = 2 }
 	}
 }
@@ -2797,6 +2797,7 @@
 	loyalty = 0.00
 	picture = L50244
 	history = {
+		1936.1.1 = { rank = 1 }
 		1939.1.1 = { rank = 1 }
 		1939.1.1 = { rank = 2 }
 	}
@@ -2838,7 +2839,7 @@
 	loyalty = 0.00
 	picture = L50251
 	history = {
-		1939.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50252 = {
@@ -2863,7 +2864,7 @@
 	loyalty = 0.00
 	picture = L50254
 	history = {
-		1939.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1941.1.1 = { rank = 2 }
 		1945.1.1 = { rank = 0 }
 	}
@@ -2934,7 +2935,7 @@
 	loyalty = 0.00
 	picture = L50263
 	history = {
-		1941.1.1 = { rank = 1 }
+		1937.7.1 = { rank = 1 }
 		1943.1.1 = { rank = 2 }
 	}
 }
@@ -2962,7 +2963,7 @@
 	loyalty = 0.00
 	picture = L50266
 	history = {
-		1940.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1941.1.1 = { rank = 2 }
 		1943.1.1 = { rank = 3 }
 	}
@@ -2990,7 +2991,7 @@
 	add_trait = defensive_doctrine
 	add_trait = serious_general
 	history = {
-		1940.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1942.1.1 = { rank = 2 }
 	}
 }
@@ -3004,7 +3005,7 @@
 	picture = L50273
 	add_trait = defensive_doctrine
 	history = {
-		1938.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50274 = {
@@ -3019,7 +3020,7 @@
 	add_trait = serious_general
 	add_trait = sincere_seeker
 	history = {
-		1939.1.1 = { rank = 1 }
+		1937.1.1 = { rank = 1 }
 		1942.5.26 = { rank = 0 }
 	}
 }
@@ -3073,7 +3074,7 @@
 	picture = L50278
 	add_trait = defensive_doctrine
 	history = {
-		1930.1.1 = { rank = 1 }
+		1930.1.1 = { rank = 2 }
 		1941.1.1 = { rank = 2 }
 	}
 }
@@ -3104,7 +3105,7 @@
 	loyalty = 0.00
 	picture = L50282
 	history = {
-		1942.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1944.1.1 = { rank = 2 }
 		1946.1.1 = { rank = 0 }
 	}
@@ -3118,7 +3119,7 @@
 	loyalty = 0.00
 	picture = L50283
 	history = {
-		1938.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1940.1.1 = { rank = 2 }
 	}
 }
@@ -3158,7 +3159,7 @@
 	picture = L50288
 	add_trait = offensive_doctrine
 	history = {
-		1937.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50289 = {
@@ -3184,9 +3185,9 @@
 	picture = L50290
 	add_trait = defensive_doctrine
 	history = {
-		1939.1.1 = { rank = 1 }
-		1939.1.1 = { rank = 2 }
-		1939.1.1 = { rank = 3 }
+		1936.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 2 }
+		1936.1.1 = { rank = 3 }
 	}
 }
 50294 = {
@@ -3211,7 +3212,7 @@
 	picture = L50295
 	add_trait = offensive_doctrine
 	history = {
-		1941.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1943.1.1 = { rank = 2 }
 	}
 }
@@ -3227,7 +3228,7 @@
 	add_trait = sincere_seeker
 	add_trait = believed_general
 	history = {
-		1939.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1945.1.1 = { rank = 0 }
 	}
 }
@@ -3293,7 +3294,7 @@
 	loyalty = 0.00
 	picture = L50307
 	history = {
-		1937.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 2 }
 		1939.1.1 = { rank = 2 }
 		1946.1.1 = { rank = 0 }
 	}
@@ -3344,7 +3345,7 @@
 	loyalty = 0.00
 	picture = L50312
 	history = {
-		1940.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1942.1.1 = { rank = 2 }
 	}
 }
@@ -3386,7 +3387,7 @@
 	picture = L50316
 	add_trait = logistics_wizard
 	history = {
-		1940.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1942.1.1 = { rank = 2 }
 	}
 }
@@ -3425,7 +3426,7 @@
 	loyalty = 0.00
 	picture = L50321
 	history = {
-		1944.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50324 = {
@@ -3507,7 +3508,7 @@
 	picture = L50329
 	add_trait = offensive_doctrine
 	history = {
-		1936.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 2 }
 		1940.1.1 = { rank = 2 }
 		1941.1.1 = { rank = 3 }
 	}
@@ -3547,7 +3548,7 @@
 	loyalty = 0.00
 	picture = L50332
 	history = {
-		1938.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 2 }
 		1941.1.1 = { rank = 2 }
 	}
 }
@@ -3615,7 +3616,7 @@
 	loyalty = 0.00
 	picture = L50339
 	history = {
-		1943.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50341 = {
@@ -3628,7 +3629,7 @@
 	picture = L50341
 	add_trait = offensive_doctrine
 	history = {
-		1930.1.1 = { rank = 1 }
+		1939.1.1 = { rank = 1 }
 		1947.1.1 = { rank = 0 }
 	}
 }
@@ -3642,7 +3643,7 @@
 	picture = L50342
 	add_trait = panzer_leader
 	history = {
-		1938.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1941.1.1 = { rank = 2 }
 	}
 }
@@ -3693,7 +3694,7 @@
 	loyalty = 0.00
 	picture = L50347
 	history = {
-		1940.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50349 = {
@@ -3717,7 +3718,7 @@
 	loyalty = 0.00
 	picture = L50351
 	history = {
-		1938.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50352 = {
@@ -3730,7 +3731,7 @@
 	picture = L50352
 	add_trait = offensive_doctrine
 	history = {
-		1937.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 2 }
 		1939.1.1 = { rank = 2 }
 		1946.1.1 = { rank = 0 }
 	}
@@ -3745,7 +3746,7 @@
 	picture = L50353
 	add_trait = trickster
 	history = {
-		1939.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1941.1.1 = { rank = 2 }
 		1946.1.1 = { rank = 3 }
 	}
@@ -3773,7 +3774,7 @@
 	loyalty = 0.00
 	picture = L50355
 	history = {
-		1938.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1940.1.1 = { rank = 2 }
 	}
 }
@@ -3826,7 +3827,7 @@
 	loyalty = 0.00
 	picture = L50359
 	history = {
-		1940.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50360 = {
@@ -3866,7 +3867,7 @@
 	loyalty = 0.00
 	picture = L50362
 	history = {
-		1940.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1943.1.1 = { rank = 2 }
 	}
 }
@@ -3892,7 +3893,7 @@
 	loyalty = 0.00
 	picture = L50364
 	history = {
-		1940.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1941.1.1 = { rank = 2 }
 		1943.1.1 = { rank = 3 }
 	}
@@ -3906,7 +3907,7 @@
 	loyalty = 0.00
 	picture = L50365
 	history = {
-		1943.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50366 = {
@@ -3932,7 +3933,7 @@
 	loyalty = 0.00
 	picture = L50367
 	history = {
-		1942.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50368 = {
@@ -3958,7 +3959,7 @@
 	loyalty = 0.00
 	picture = L50369
 	history = {
-		1938.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50370 = {
@@ -3971,8 +3972,8 @@
 	picture = L50370
 	add_trait = spotter
 	history = {
-		1930.1.1 = { rank = 1 }
-		1930.1.1 = { rank = 2 }
+		1937.5.1 = { rank = 1 }
+		1937.5.1 = { rank = 2 }
 	}
 }
 50371 = {
@@ -3997,7 +3998,7 @@
 	loyalty = 0.00
 	picture = L50372
 	history = {
-		1938.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1940.1.1 = { rank = 2 }
 		1946.1.1 = { rank = 0 }
 	}
@@ -4025,7 +4026,7 @@
 	loyalty = 0.00
 	picture = L50375
 	history = {
-		1939.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1944.1.1 = { rank = 2 }
 	}
 }
@@ -4039,7 +4040,7 @@
 	picture = L50376
 	add_trait = superior_air_tactician
 	history = {
-		1937.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1946.1.1 = { rank = 0 }
 	}
 }
@@ -4053,8 +4054,8 @@
 	picture = L50377
 	add_trait = tank_buster
 	history = {
-		1930.1.1 = { rank = 1 }
-		1930.1.1 = { rank = 2 }
+		1938.1.1 = { rank = 1 }
+		1938.1.1 = { rank = 2 }
 	}
 }
 50378 = {
@@ -4118,7 +4119,7 @@
 	picture = L50382
 	add_trait = superior_air_tactician
 	history = {
-		1944.1.1 = { rank = 1 }
+		1938.1.1 = { rank = 1 }
 	}
 }
 50383 = {
@@ -4144,7 +4145,7 @@
 	loyalty = 0.00
 	picture = L50384
 	history = {
-		1938.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 	}
 }
 50385 = {
@@ -4156,7 +4157,7 @@
 	loyalty = 0.00
 	picture = L50385
 	history = {
-		1937.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1938.1.1 = { rank = 2 }
 		1941.1.1 = { rank = 3 }
 	}
@@ -4197,7 +4198,7 @@
 	picture = L50388
 	add_trait = fleet_destroyer
 	history = {
-		1939.1.1 = { rank = 1 }
+		1936.1.1 = { rank = 1 }
 		1941.1.1 = { rank = 2 }
 	}
 }
@@ -4225,5 +4226,3857 @@
 	picture = L4000153
 	history = {
 		1930.1.1 = { rank = 1 }
+	}
+}
+
+4000811 = {
+	name = "ÍõÖÙÁ®"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 4
+	loyalty = 0.00
+	add_trait = defensive_doctrine
+	history = {
+		1936.1.1 = { rank = 1 }
+	}
+}
+4000812 = {
+	name = "³Âç÷"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	history = {
+		1936.1.1 = { rank = 1 }
+	}
+}
+4000813 = {
+	name = "ÀîÊ÷É­"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	history = {
+		1936.1.1 = { rank = 1 }
+	}
+}
+4000814 = {
+	name = "ÎÂÓ¦ÐÇ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	add_trait = logistics_wizard
+	history = {
+		1936.1.1 = { rank = 1 }
+	}
+}
+4000815 = {
+	name = "³Â¼Ì³Ð"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 4
+	loyalty = 0.00
+	add_trait = defensive_doctrine
+	history = {
+		1936.1.1 = { rank = 2 }
+	}
+}
+4000816 = {
+	name = "ÖÜ»ëÔª"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 4
+	loyalty = 0.00
+	add_trait = offensive_doctrine
+	history = {
+		1936.1.1 = { rank = 2 }
+	}
+}
+4000817 = {
+	name = "Àî¼°À¼"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	history = {
+		1936.1.1 = { rank = 1 }
+	}
+}
+4000818 = {
+	name = "³ÂÁÒ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	history = {
+		1936.1.1 = { rank = 1 }
+	}
+}
+4000819 = {
+	name = "¸ÊÀö³õ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	history = {
+		1936.1.1 = { rank = 1 }
+	}
+}
+4000820 = {
+	name = "³ÂÑµÓ¾"
+	country = CHI
+	type = sea
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	add_trait = superior_tactician
+	history = {
+		1936.1.1 = { rank = 2 }
+	}
+}
+4000821 = {
+	name = "¶­îÈ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 4
+	loyalty = 0.00
+	history = {
+		1936.1.1 = { rank = 1 }
+	}
+}
+4000822 = {
+	name = "ÀîÌú¾ü"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 4
+	loyalty = 0.00
+	add_trait = offensive_doctrine
+	history = {
+		1936.1.1 = { rank = 1 }
+	}
+}
+4000823 = {
+	name = "¶¡µÂÂ¡"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	history = {
+		1936.1.1 = { rank = 1 }
+	}
+}
+4000824 = {
+	name = "Áº¹ÚÓ¢"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	history = {
+		1936.1.1 = { rank = 1 }
+	}
+}
+# merged from CGD (4000117)
+4001001 = {
+	name = "»Æ¹âÈñ"
+	country = CHI
+	type = air
+	skill = 0
+	max_skill = 3
+	loyalty = 0.00
+	picture = M3000037
+	history = {
+		1936.7.15 = { rank = 1 }
+	}
+}
+# merged from CGD (4000133)
+4001002 = {
+	name = "³Â¼ÃÌÄ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	picture = M502008
+	loyalty = 0.00
+	history = {
+		1936.7.15 = { rank = 1 }
+		1936.7.15 = { rank = 2 }
+	}
+}
+# merged from CGD (4000118)
+4001003 = {
+	name = "ÓàººÄ±"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	picture = CGDL0001
+	history = {
+		1936.7.15 = { rank = 1 }
+	}
+}
+# merged from CGD (4000119)
+4001004 = {
+	name = "ÕÅ´ï"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 0.00
+	history = {
+		1936.7.15 = { rank = 1 }
+	}
+}
+# merged from CGD (4000120)
+4001005 = {
+	name = "»ÆÑÓèå"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 0.00
+	history = {
+		1936.7.15 = { rank = 1 }
+	}
+}
+# merged from CGD (4000121)
+4001006 = {
+	name = "»ÆÈÎå¾"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 0.00
+	picture = CGDL0002
+	history = {
+		1936.7.15 = { rank = 1 }
+	}
+}
+# merged from CGD (4000122)
+4001007 = {
+	name = "çÑÅàÄÏ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 0.00
+	picture = L50242
+	history = {
+		1936.7.15 = { rank = 1 }
+	}
+}
+# merged from CGD (4000123)
+4001008 = {
+	name = "³ÂÎ¬ÖÜ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 0.00
+	history = {
+		1936.7.15 = { rank = 1 }
+	}
+}
+# merged from CGD (4000125)
+4001009 = {
+	name = "ÄªÏ£µÂ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 0.00
+	picture = CGDL0003
+	history = {
+		1936.7.15 = { rank = 1 }
+	}
+}
+# merged from CGD (4000126)
+4001010 = {
+	name = "³ÂÕÂ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 0.00
+	picture = CGDL0004
+	history = {
+		1936.7.15 = { rank = 1 }
+	}
+}
+# merged from CGD (4000127)
+4001011 = {
+	name = "ÕÅÈð¹ó"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 0.00
+	history = {
+		1936.7.15 = { rank = 1 }
+	}
+}
+# merged from CGD (4000128)
+4001012 = {
+	name = "Î×½£ÐÛ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 0.00
+	picture = CGDL0005
+	history = {
+		1936.7.15 = { rank = 1 }
+	}
+}
+# merged from CGD (50175)
+4001013 = {
+	name = "Àîºº»ê"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 4
+	loyalty = 0.00
+	picture = L50175
+	history = {
+		1936.7.15 = { rank = 1 }
+	}
+}
+# merged from CGD (4000129)
+4001014 = {
+	name = "µËÁú¹â"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 0.00
+	picture = CGDL0006
+	history = {
+		1936.7.15 = { rank = 1 }
+	}
+}
+# merged from CGD (50133)
+4001015 = {
+	name = "»ÆÌÎ"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 3
+	loyalty = 0.00
+	picture = L50133
+	add_trait = engineer
+	history = {
+		1936.7.15 = { rank = 1 }
+	}
+}
+# merged from CGD (4000130)
+4001016 = {
+	name = "ÔøÓÑÈÊ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 0.00
+	history = {
+		1936.7.15 = { rank = 1 }
+	}
+}
+# merged from CGD (4000131)
+4001017 = {
+	name = "Ì·åä"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 0.00
+	history = {
+		1936.7.15 = { rank = 1 }
+	}
+}
+# merged from CGD (4000132)
+4001018 = {
+	name = "Ò¶ÕØ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 0.00
+	history = {
+		1936.7.15 = { rank = 1 }
+	}
+}
+# merged from CDB (50011)
+4001019 = {
+	name = "ÕÅÑ§Á¼"
+	country = CHI
+	type = land
+	skill = 3
+	max_skill = 5
+	loyalty = 0.00
+	picture = L50011
+	add_trait = offensive_doctrine
+	add_trait = sincere_seeker
+	history = {
+		1937.1.1 = { rank = 1 }
+		1937.1.1 = { rank = 2 }
+		1937.1.1 = { rank = 3 }
+		1937.1.1 = { rank = 4 }
+	}
+}
+# merged from CDB (50233)
+4001020 = {
+	name = "ÂíÕ¼É½"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 5
+	loyalty = 0.00
+	picture = L50233
+	add_trait = winter_specialist
+	add_trait = trickster
+	history = {
+		1937.1.1 = { rank = 1 }
+		1944.1.1 = { rank = 2 }
+	}
+}
+# merged from CDB (50340)
+4001021 = {
+	name = "Ñî»¢³Ç"
+	country = CHI
+	type = land
+	skill = 3
+	max_skill = 5
+	loyalty = 0.00
+	picture = L50340
+	add_trait = sincere_seeker
+	history = {
+		1937.1.1 = { rank = 1 }
+		1937.1.1 = { rank = 2 }
+		1937.1.1 = { rank = 3 }
+		1937.1.1 = { rank = 4 }
+	}
+}
+# merged from CDB (50243)
+4001022 = {
+	name = "Ä²ÖÐçñ"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 3
+	loyalty = 0.00
+	picture = L50243
+	history = {
+		1937.1.1 = { rank = 1 }
+		1944.1.1 = { rank = 0 }
+	}
+}
+# merged from CDB (50005)
+4001023 = {
+	name = "³£¶÷¶à"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 3
+	loyalty = 0.00
+	picture = L50005
+	history = {
+		1937.1.1 = { rank = 1 }
+	}
+}
+# merged from CDB (50319)
+4001024 = {
+	name = "ÍõÒÔÕÜ"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 4
+	loyalty = 0.00
+	picture = L50319
+	add_trait = defensive_doctrine
+	history = {
+		1937.1.1 = { rank = 1 }
+		1937.1.1 = { rank = 2 }
+	}
+}
+# merged from CDB (50059)
+4001025 = {
+	name = "ÖÜ¸£³É"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 3
+	loyalty = 0.00
+	picture = L50059
+	history = {
+		1937.1.1 = { rank = 1 }
+	}
+}
+# merged from CDB (50212)
+4001026 = {
+	name = "Áõ¹ðÎå"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 3
+	loyalty = 0.00
+	picture = L50212
+	history = {
+		1937.1.1 = { rank = 1 }
+		1940.1.1 = { rank = 0 }
+	}
+}
+# merged from CDB (50216)
+4001027 = {
+	name = "Áõ¶àÜõ"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 3
+	loyalty = 0.00
+	picture = L50216
+	history = {
+		1937.1.1 = { rank = 1 }
+		1937.1.1 = { rank = 2 }
+		1945.1.1 = { rank = 0 }
+	}
+}
+# merged from CDB (50305)
+4001028 = {
+	name = "Íò¸£÷ë"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 3
+	loyalty = 0.00
+	picture = L50305
+	add_trait = logistics_wizard
+	history = {
+		1937.1.1 = { rank = 1 }
+		1937.1.1 = { rank = 2 }
+	}
+}
+# merged from CDB (50127)
+4001029 = {
+	name = "»ÆÏÔÉù"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 3
+	loyalty = 0.00
+	picture = L50127
+	add_trait = defensive_doctrine
+	history = {
+		1937.1.1 = { rank = 1 }
+		1937.1.1 = { rank = 2 }
+		1941.1.1 = { rank = 0 }
+	}
+}
+# merged from CDB (50082)
+4001030 = {
+	name = "·ëÇÕÔÕ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	picture = L50082
+	history = {
+		1937.1.1 = { rank = 1 }
+		1942.1.1 = { rank = 0 }
+	}
+}
+# merged from CDB (50270)
+4001031 = {
+	name = "ËïÎµÈç"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 4
+	loyalty = 0.00
+	picture = L50270
+	history = {
+		1937.1.1 = { rank = 1 }
+		1938.1.1 = { rank = 2 }
+		1946.1.1 = { rank = 0 }
+	}
+}
+# merged from CDB (50026)
+4001032 = {
+	name = "ÕÔÊÙÉ½"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 4
+	loyalty = 0.00
+	picture = L50026
+	history = {
+		1937.1.1 = { rank = 1 }
+	}
+}
+# merged from CDB (50157)
+4001033 = {
+	name = "¿×´ÓÖÜ"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 4
+	loyalty = 0.00
+	picture = L50157
+	history = {
+		1937.1.1 = { rank = 1 }
+	}
+}
+# merged from CDB (50336)
+4001034 = {
+	name = "ÎäÊ¿Ãô"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 3
+	add_trait = sincere_seeker
+	loyalty = 0.00
+	picture = L50336
+	history = {
+		1937.1.1 = { rank = 1 }
+		1939.1.1 = { rank = 0 }
+	}
+}
+# merged from CDB (50145)
+4001035 = {
+	name = "¸ß¹ð×Ì"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 4
+	loyalty = 0.00
+	picture = L50145
+	history = {
+		1937.1.1 = { rank = 1 }
+		1940.1.1 = { rank = 2 }
+	}
+}
+# merged from CDB (50285)
+4001036 = {
+	name = "µË±¦Éº"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 4
+	loyalty = 0.00
+	picture = L50285
+	history = {
+		1937.1.1 = { rank = 1 }
+		1941.1.1 = { rank = 2 }
+	}
+}
+# merged from CDB (50348)
+4001037 = {
+	name = "¸ß¸£Ô´"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	picture = 2L50348
+	add_trait = defensive_doctrine
+	history = {
+		1937.1.1 = { rank = 1 }
+	}
+}
+# merged from CDB (503005)
+4001038 = {
+	name = "Îâ¿ËÈÊ"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 3
+	loyalty = 1.00
+	picture = L503005
+	add_trait = panzer_leader
+	history = {
+		1937.1.1 = { rank = 1 }
+	}
+}
+# merged from CDB (503006)
+4001039 = {
+	name = "¹ùÏ£Åô"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 2
+	loyalty = 1.00
+	picture = L503006
+	add_trait = commando
+	history = {
+		1937.1.1 = { rank = 1 }
+	}
+}
+# merged from CDB (503009)
+4001040 = {
+	name = "Ì´×ÔÐÂ"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 2
+	loyalty = 0.00
+	history = {
+		1937.1.1 = { rank = 1 }
+	}
+}
+# merged from CDB (503012)
+4001041 = {
+	name = "Éò¿Ë"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 2
+	loyalty = 1.00
+	history = {
+		1937.1.1 = { rank = 1 }
+	}
+}
+# merged from CDB (503013)
+4001042 = {
+	name = "ÕÅÎÄÇå"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 2
+	loyalty = 1.00
+	history = {
+		1937.1.1 = { rank = 1 }
+	}
+}
+# merged from CDB (503014)
+4001043 = {
+	name = "ÀîÕñÌÆ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 1.00
+	history = {
+		1937.1.1 = { rank = 1 }
+
+	}
+}
+# merged from CDB (503015)
+4001044 = {
+	name = "Áõº²¶«"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 1.00
+	picture = L503015
+	history = {
+		1937.1.1 = { rank = 1 }
+	}
+}
+# merged from CDB (503017)
+4001045 = {
+	name = "ÕÔÒã"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 1.00
+	history = {
+		1937.1.1 = { rank = 1 }
+	}
+}
+# merged from CDB (503018)
+4001046 = {
+	name = "ÓÚÑ§ÖÒ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 4
+	loyalty = 1.00
+	picture = L503018
+	add_trait = offensive_doctrine
+	history = {
+		1937.1.1 = { rank = 1 }
+		1937.1.1 = { rank = 2 }
+	}
+}
+# merged from CDB (50207)
+4001047 = {
+	name = "çÑ³ÎÁ÷"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 4
+	loyalty = 0.00
+	picture = L50207
+	add_trait = defensive_doctrine
+	history = {
+		1937.1.1 = { rank = 1 }
+		1937.1.1 = { rank = 2 }
+	}
+}
+# merged from CDB (50269)
+4001048 = {
+	name = "ÁõÆôÎÄ"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 3
+	loyalty = 0.00
+	picture = L50269
+	history = {
+		1937.1.1 = { rank = 1 }
+	}
+}
+# merged from CDB (50279)
+4001049 = {
+	name = "·ëÕ¼º£"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 4
+	loyalty = 0.00
+	picture = L50279
+	history = {
+		1937.1.1 = { rank = 1 }
+	}
+}
+# merged from CDB (50284)
+4001050 = {
+	name = "ÖÜ¹âÁÒ"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 3
+	loyalty = 0.00
+	history = {
+		1937.1.1 = { rank = 1 }
+		1937.1.1 = { rank = 2 }
+	}
+}
+# merged from CDB (50309)
+4001051 = {
+	name = "ÖìºèÑ«"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 4
+	add_trait = trickster
+	loyalty = 0.00
+	picture = L50309
+	history = {
+		1937.1.1 = { rank = 1 }
+		1937.1.1 = { rank = 2 }
+	}
+}
+# merged from CSC (4000761)
+4001052 = {
+	name = "Ñî¸É²Å"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 3
+	loyalty = 0.00
+	picture = L4000761
+	history = {
+		1937.7.1 = { rank = 1 }
+	}
+}
+# merged from CSC (50343)
+4001053 = {
+	name = "ÑîÉ­"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 4
+	loyalty = 0.00
+	picture = L50343
+	history = {
+		1937.7.1 = { rank = 1 }
+		1937.7.1 = { rank = 2 }
+		1937.7.1 = { rank = 3 }
+	}
+}
+# merged from CSC (4000766)
+4001054 = {
+	name = "º«È«ÆÓ"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 3
+	loyalty = 0.00
+	history = {
+		1937.7.1 = { rank = 1 }
+		1937.7.1 = { rank = 2 }
+	}
+}
+# merged from CSC (4000767)
+4001055 = {
+	name = "³ÂÁ¼»ù"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 0.00
+	history = {
+		1937.7.1 = { rank = 1 }
+	}
+}
+# merged from CSC (4000768)
+4001056 = {
+	name = "¸µÒí"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 0.00
+	history = {
+		1937.7.1 = { rank = 1 }
+	}
+}
+# merged from CSC (4000769)
+4001057 = {
+	name = "ÏÄÊ×Ñ«"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 3
+	loyalty = 1.00
+	picture = M3000026
+	history = {
+		1937.7.1 = { rank = 1 }
+		1937.7.1 = { rank = 2 }
+	}
+}
+# merged from CSC (4000770)
+4001058 = {
+	name = "ÌÆÛ¨²®"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 0.00
+	history = {
+		1937.7.1 = { rank = 1 }
+	}
+}
+# merged from CSC (4000771)
+4001059 = {
+	name = "ÎâÊØÈ¨"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 0.00
+	history = {
+		1937.7.1 = { rank = 1 }
+	}
+}
+# merged from CSC (50161)
+4001060 = {
+	name = "¹ùÑ«ì÷"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 4
+	loyalty = 0.00
+	picture = L50161
+	history = {
+		1937.7.1 = { rank = 1 }
+		1939.1.1 = { rank = 2 }
+	}
+}
+# merged from CSC (4000074)
+4001061 = {
+
+	name = "ÍõçÚÐ÷"
+
+	country = CHI
+	type = land
+
+	skill = 0
+	max_skill = 3
+	loyalty = 1.00
+
+	picture = L4000074
+	history = {
+
+		1937.7.1 = { rank = 1 }
+
+	}
+
+}
+# merged from CSC (4000075)
+4001062 = {
+
+	name = "ÌïËÌÒ¢"
+
+	country = CHI
+	type = land
+
+	skill = 0
+
+	max_skill = 4
+
+	loyalty = 1.00
+
+	picture = L4000075
+	history = {
+
+		1937.7.1 = { rank = 1 }
+		1937.7.1 = { rank = 2 }
+
+	}
+
+}
+# merged from CSC (4000076)
+4001063 = {
+
+	name = "ÌÆÊ½×ñ"
+
+	country = CHI
+	type = land
+
+	skill = 1
+
+	max_skill = 4
+
+	loyalty = 1.00
+
+	picture = L4000076
+	add_trait = fortress_buster
+	history = {
+
+		1937.7.1 = { rank = 1 }
+		1937.7.1 = { rank = 2 }
+
+	}
+
+}
+# merged from CSC (4000077)
+4001064 = {
+
+	name = "ÅËÎÄ»ª"
+
+	country = CHI
+	type = land
+
+	skill = 0
+	max_skill = 4
+
+	loyalty = 1.00
+
+	picture = L4000077
+	add_trait = old_guard
+	add_trait = fortress_buster
+	history = {
+
+		1937.7.1 = { rank = 1 }
+		1937.7.1 = { rank = 2 }
+		1937.7.1 = { rank = 3 }
+
+	}
+
+}
+# merged from CSC (4000078)
+4001065 = {
+
+	name = "ºÎ¹âÁÒ"
+
+	country = CHI
+	type = land
+
+	skill = 1
+	max_skill = 4
+
+	loyalty = 1.00
+
+	picture = L4000078
+	add_trait = old_guard
+	history = {
+
+		1937.7.1 = { rank = 1 }
+
+	}
+
+}
+# merged from CSC (4000079)
+4001066 = {
+
+	name = "·ëµÂÕ«"
+
+	country = CHI
+	type = land
+
+	skill = 0
+	max_skill = 3
+
+	loyalty = 1.00
+
+	picture = L4000079
+	add_trait = old_guard
+	history = {
+
+		1937.7.1 = { rank = 1 }
+
+	}
+
+}
+# merged from CSC (4000080)
+4001067 = {
+
+	name = "ÂÞÔóÖÞ"
+
+	country = CHI
+	type = land
+
+	skill = 1
+	max_skill = 3
+	loyalty = 1.00
+
+	picture = L4000080
+	history = {
+
+		1937.7.1 = { rank = 1 }
+		1937.7.1 = { rank = 2 }
+
+	}
+
+}
+# merged from CSC (50322)
+4001068 = {
+
+	name = "ÍõÃúÕÂ"
+
+	country = CHI
+	type = land
+
+	skill = 1
+	max_skill = 4
+	loyalty = 1.00
+
+	picture = L4000081
+	add_trait = offensive_doctrine
+	add_trait = sincere_seeker
+	history = {
+
+		1937.7.1 = { rank = 1 }
+		1937.7.1 = { rank = 2 }
+
+	}
+
+}
+# merged from CSC (4000083)
+4001069 = {
+
+	name = "¶­ËÎçñ"
+
+	country = CHI
+	type = land
+
+	skill = 0
+	max_skill = 3
+	loyalty = 1.00
+
+	picture = L4000083
+	history = {
+
+		1937.7.1 = { rank = 1 }
+
+	}
+
+}
+# merged from CSC (4000084)
+4001070 = {
+
+	name = "·¶ÉÜÔö"
+    	country = CHI
+	type = land
+
+	skill = 3
+	max_skill = 5
+	loyalty = 1.00
+
+	picture = L4000084
+	add_trait = sincere_seeker
+	add_trait = defensive_doctrine
+	history = {
+
+		1937.7.1 = { rank = 1 }
+		1937.7.1 = { rank = 2 }
+		1940.11.1 = { rank = 3 }
+
+	}
+
+}
+# merged from CSC (4000085)
+4001071 = {
+
+	name = "ÂíØ¹ÖÇ"
+    	country = CHI
+	type = land
+
+	skill = 0
+	max_skill = 3
+	loyalty = 1.00
+
+	picture = L4000085
+	history = {
+
+		1937.7.1 = { rank = 1 }
+		1937.7.1 = { rank = 2 }
+	}
+}
+# merged from CSC (4000086)
+4001072 = {
+
+	name = "»ÆÒþ"
+    	country = CHI
+	type = land
+
+	skill = 2
+	max_skill = 3
+	loyalty = 1.00
+
+	picture = L4000086
+	add_trait = offensive_doctrine
+	history = {
+
+		1937.7.1 = { rank = 1 }
+		1937.7.1 = { rank = 2 }
+	}
+
+}
+# merged from CSC (4000087)
+4001073 = {
+
+	name = "³Â¶¦Ñ«"
+    	country = CHI
+	type = land
+
+	skill = 1
+	max_skill = 3
+	loyalty = 1.00
+
+	picture = L4000087
+	history = {
+
+		1937.7.1 = { rank = 1 }
+		1937.7.1 = { rank = 2 }
+	}
+
+}
+# merged from CSC (4000088)
+4001074 = {
+
+	name = "Ñî¹úìõ"
+    	country = CHI
+	type = land
+
+	skill = 0
+	max_skill = 3
+	loyalty = 1.00
+
+	picture = L4000088
+	history = {
+
+		1937.7.1 = { rank = 1 }
+	}
+
+}
+# merged from CSC (4000090)
+4001075 = {
+
+	name = "¹ù²ýÃ÷"
+    	country = CHI
+	type = land
+
+	skill = 1
+	max_skill = 4
+	loyalty = 1.00
+
+	picture = L4000090
+	history = {
+
+		1937.7.1 = { rank = 1 }
+		1937.7.1 = { rank = 2 }
+	}
+}
+# merged from CSC (4000091)
+4001076 = {
+
+	name = "ÁÎÕð"
+    	country = CHI
+	type = land
+
+	skill = 2
+	max_skill = 5
+	loyalty = 1.00
+
+	picture = L4000091
+	add_trait = winter_specialist
+	history = {
+
+		1937.7.1 = { rank = 1 }
+		1937.7.1 = { rank = 2 }
+	}
+}
+# merged from CSC (4000092)
+4001077 = {
+
+	name = "³ÂÀ¼Í¤"
+    	country = CHI
+	type = land
+
+	skill = 1
+	max_skill = 3
+	loyalty = 1.00
+
+	picture = L4000092
+	history = {
+
+		1937.7.1 = { rank = 1 }
+	}
+}
+# merged from CSC (4000093)
+4001078 = {
+
+	name = "ÑîººÓò"
+    	country = CHI
+	type = land
+
+	skill = 1
+	max_skill = 4
+	loyalty = 1.00
+
+	picture = L4000093
+	history = {
+
+		1937.7.1 = { rank = 1 }
+		1937.7.1 = { rank = 2 }
+	}
+}
+# merged from CSC (4000094)
+4001079 = {
+
+	name = "ÏÄ¾¼"
+    	country = CHI
+	type = land
+
+	skill = 0
+	max_skill = 3
+	loyalty = 1.00
+
+	picture = L4000094
+	history = {
+
+		1937.7.1 = { rank = 1 }
+	}
+}
+# merged from CSC (4000095)
+4001080 = {
+	name = "ÁõÏæ"
+    	country = CHI
+	type = land
+
+	skill = 1
+	max_skill = 5
+	loyalty = 1.00
+
+	picture = M3000027
+	add_trait = sincere_seeker
+	history = {
+
+		1937.7.1 = { rank = 1 }
+		1937.7.1 = { rank = 2 }
+		1937.7.1 = { rank = 3 }
+		1937.7.1 = { rank = 4 }
+	}
+}
+# merged from CSC (4000097)
+4001081 = {
+	name = "µËÎýºî"
+    	country = CHI
+	type = land
+
+	skill = 3
+	max_skill = 5
+	loyalty = 1.00
+
+	picture = M3000031
+	add_trait = logistics_wizard
+	add_trait = old_guard
+	history = {
+
+		1937.7.1 = { rank = 1 }
+		1937.7.1 = { rank = 2 }
+	}
+}
+# merged from CSC (4000098)
+4001082 = {
+	name = "ÍõÁê»ù"
+    	country = CHI
+	type = land
+
+	skill = 3
+	max_skill = 3
+	loyalty = 1.00
+
+	picture = M3000032
+	add_trait = old_guard
+	history = {
+
+		1937.7.1 = { rank = 1 }
+		1937.7.1 = { rank = 2 }
+		1937.7.1 = { rank = 3 }
+	}
+}
+# merged from CSC (4000099)
+4001083 = {
+	name = "Áõ´æºñ"
+    	country = CHI
+	type = land
+
+	skill = 0
+	max_skill = 3
+	loyalty = 1.00
+
+	picture = M3000033
+	add_trait = old_guard
+	history = {
+
+		1937.7.1 = { rank = 1 }
+		1937.7.1 = { rank = 2 }
+	}
+}
+# merged from CSC (4000100)
+4001084 = {
+	name = "Àî¼ÒîÚ"
+    	country = CHI
+	type = land
+
+	skill = 1
+	max_skill = 5
+	loyalty = 1.00
+
+	picture = M3000034
+	add_trait = sincere_seeker
+	history = {
+
+		1937.7.1 = { rank = 1 }
+		1937.7.1 = { rank = 2 }
+	}
+}
+# merged from CGX (50000)
+4001085 = {
+	name = "°×³çìû"
+	country = CHI
+	type = land
+	skill = 3
+	max_skill = 8
+	loyalty = 0.00
+	picture = L50000
+	add_trait = trickster
+	add_trait = tactical_genius
+	history = {
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 2 }
+		1946.1.1 = { rank = 3 }
+	}
+}
+# merged from CGX (50012)
+4001086 = {
+	name = "ÕÅäÆ"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 3
+	loyalty = 0.00
+	picture = L50012
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CGX (50094)
+4001087 = {
+	name = "ºØÎ¬Õä"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 4
+	loyalty = 0.00
+	picture = L50094
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CGX (50100)
+4001088 = {
+	name = "ÏÄ¹úè°"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 3
+	loyalty = 0.00
+	picture = L50100
+	add_trait = fortress_buster
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CGX (50101)
+4001089 = {
+	name = "ÏÄÍþ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 4
+	loyalty = 0.00
+	picture = L50101
+	history = {
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 2 }
+	}
+}
+# merged from CGX (50132)
+4001090 = {
+	name = "»ÆÉÜ¸f"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 4
+	loyalty = 0.00
+	picture = L50132
+	add_trait = logistics_wizard
+	history = {
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 2 }
+		1946.1.1 = { rank = 3 }
+	}
+}
+# merged from CGX (50143)
+4001091 = {
+	name = "ãÛÎ¬Óº"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 4
+	loyalty = 0.00
+	picture = L50143
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CGX (50158)
+4001092 = {
+	name = "¹ùâã"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 3
+	loyalty = 0.00
+	picture = L50158
+	add_trait = engineer
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CGX (50182)
+4001093 = {
+	name = "ÀîÆ·ÏÉ"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 3
+	loyalty = 0.00
+	picture = L50182
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CGX (50186)
+4001094 = {
+	name = "Àî×ÚÈÊ"
+	country = CHI
+	type = land
+	skill = 3
+	max_skill = 5
+	loyalty = 0.00
+	picture = L50186
+	add_trait = offensive_doctrine
+	add_trait = serious_general
+	add_trait = sincere_seeker
+	history = {
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 2 }
+		1946.1.1 = { rank = 3 }
+		1946.1.1 = { rank = 4 }
+	}
+}
+# merged from CGX (50193)
+4001095 = {
+	name = "ÁÎÀÚ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 5
+	loyalty = 0.00
+	picture = L50193
+	add_trait = logistics_wizard
+	history = {
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 2 }
+	}
+}
+# merged from CGX (50215)
+4001096 = {
+	name = "ÁõÊ¿Òã"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 3
+	loyalty = 0.00
+	picture = L50215
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CGX (50245)
+4001097 = {
+	name = "ÇøÊÙÄê"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 5
+	loyalty = 0.00
+	picture = L50245
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CGX (50249)
+4001098 = {
+	name = "ÅÓººìõ"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 4
+	loyalty = 0.00
+	picture = L50249
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CGX (50262)
+4001099 = {
+	name = "ËÕ×æÜ°"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 3
+	loyalty = 0.00
+	picture = L50262
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CGX (50292)
+4001100 = {
+	name = "ÇØÁØ"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 3
+	loyalty = 0.00
+	picture = L50292
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CGX (4000145)
+4001101 = {
+	name = "ÐìÆôÃ÷"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 4
+	loyalty = 0.00
+	picture = L4000145
+	add_trait = offensive_doctrine
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CGX (4000146)
+4001102 = {
+	name = "Ñî¿¡²ý"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	add_trait = offensive_doctrine
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CGX (4000147)
+4001103 = {
+	name = "³ÌÊ÷"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CGX (4000148)
+4001104 = {
+	name = "ÍõÔÞ±ó"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 0.00
+	picture = L4000148
+	add_trait = fortress_buster
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CGX (4000149)
+4001105 = {
+	name = "ÄªÊ÷½Ü"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	picture = L4000149
+	add_trait = defensive_doctrine
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CGX (4000150)
+4001106 = {
+	name = "ñûÁ¬·¼"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	picture = L4000150
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CGX (4000151)
+4001107 = {
+	name = "ÁèÑ¹Î÷"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	picture = L4000151
+	add_trait = defensive_doctrine
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CGX (4000152)
+4001108 = {
+	name = "»Æ¹Ì"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CGX (4000155)
+4001109 = {
+	name = "ÄªµÂºê"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	picture = L4000155
+	add_trait = offensive_doctrine
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CGX (4000156)
+4001110 = {
+	name = "ÌÆÈçÈå"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	picture = L4000156
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CGX (4000157)
+4001111 = {
+	name = "Ì·ºÎÒ×"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	add_trait = logistics_wizard
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CGX (50032)
+4001112 = {
+	name = "³Â¼Ã»¸"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 4
+	loyalty = 0.00
+	picture = L50032
+	history = {
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 2 }
+	}
+}
+# merged from CSX (503003)
+4001113 = {
+	name = "Àî·þâß"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 3
+	loyalty = 0.00
+	picture = L50174
+	history = {
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 2 }
+		1946.1.1 = { rank = 3 }
+	}
+}
+# merged from CSX (503007)
+4001114 = {
+	name = "ÉÌÕð"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 1.00
+	picture = L503007
+	add_trait = logistics_wizard
+	history = {
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 2 }
+	}
+}
+# merged from CSX (503008)
+4001115 = {
+	name = "Ê·Ôó²¨"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 1.00
+	picture = L503008
+	history = {
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 2 }
+	}
+}
+# merged from CSX (503010)
+4001116 = {
+	name = "Íõ¾¸¹ú"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 2
+	loyalty = 0.00
+	picture = L50314
+	add_trait = defensive_doctrine
+	history = {
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 2 }
+		1946.1.1 = { rank = 0 }
+	}
+}
+# merged from CSX (503011)
+4001117 = {
+	name = "ÑÖÎýÉ½"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 3
+	loyalty = 1.00
+	picture = L50348
+	add_trait = defensive_doctrine
+	history = {
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 2 }
+		1946.1.1 = { rank = 3 }
+		1946.1.1 = { rank = 4 }
+	}
+}
+# merged from CSX (50113)
+4001118 = {
+	name = "ÐìÓÀ²ý"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 4
+	loyalty = 0.00
+	picture = L50113
+	add_trait = logistics_wizard
+	history = {
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 2 }
+		1946.1.1 = { rank = 3 }
+	}
+}
+# merged from CSX (50020)
+4001119 = {
+	name = "ÕÅÒñÎà"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 2
+	loyalty = 0.00
+	picture = L50020
+	add_trait = friction_specialist
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CSX (50021)
+4001120 = {
+	name = "ÕÔ³Ðç·"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	picture = L50021
+	history = {
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 0 }
+	}
+}
+# merged from CSX (50337)
+4001121 = {
+	name = "Ñî°®Ô´"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	picture = L50337
+	add_trait = offensive_doctrine
+	add_trait = old_guard
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CSX (50264)
+4001122 = {
+	name = "Ëï³þ"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 3
+	loyalty = 0.00
+	picture = L50264
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CSX (50029)
+4001123 = {
+	name = "³Â³¤½Ý"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	picture = L50029
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CSX (50164)
+4001124 = {
+	name = "¹ù×Ú·Ú"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 3
+	loyalty = 0.00
+	picture = L50164
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CSX (503001)
+4001125 = {
+	name = "ÖÜçé"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 0.00
+	picture = L503001
+	add_trait = panzer_leader
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CSX (503000)
+4001126 = {
+	name = "³þÏª´º"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 3
+	loyalty = 1.00
+	picture = L503000
+	add_trait = defensive_doctrine
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CSX (503019)
+4001127 = {
+	name = "Ñî³ÎÔ´"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 1.00
+	add_trait = logistics_wizard
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CSX (503002)
+4001128 = {
+	name = "ÑîÐ§Å·"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 2
+	loyalty = 1.00
+	picture = L503002
+	history = {
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 0 }
+	}
+}
+# merged from CSX (503004)
+4001129 = {
+	name = "¶Å´ºÒÊ"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 3
+	loyalty = 1.00
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CSY (50085)
+4001130 = {
+	name = "¸µ×÷Òå"
+	country = CHI
+	type = land
+	skill = 3
+	max_skill = 5
+	loyalty = 0.00
+	picture = L50085
+	add_trait = serious_general
+	add_trait = mao_army_4
+
+	add_trait = winter_specialist
+	history = {
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 2 }
+		1946.1.1 = { rank = 3 }
+		1946.1.1 = { rank = 4 }
+	}
+}
+# merged from CSY (50300)
+4001131 = {
+	name = "¶­ÆäÎä"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 4
+	loyalty = 0.00
+	picture = L50300
+	add_trait = serious_general
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CSY (50160)
+4001132 = {
+	name = "¹ù¾°ÔÆ"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 3
+	loyalty = 0.00
+	picture = L50160
+	add_trait = logistics_wizard
+	history = {
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 0 }
+	}
+}
+# merged from CSY (4000158)
+4001133 = {
+	name = "Â³Ó¢÷ë"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 4
+	loyalty = 0.00
+	picture = L4000158
+	add_trait = defense_army
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CSY (4000159)
+4001134 = {
+	name = "ËïÀ¼·å"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 4
+	loyalty = 0.00
+	picture = L4000159
+	add_trait = offensive_doctrine
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CSY (4000160)
+4001135 = {
+	name = "ÍõÔÞ³¼"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CSY (4000161)
+4001136 = {
+	name = "Óô´«Òå"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	add_trait = offensive_doctrine
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CSY (4000162)
+4001137 = {
+	name = "°²´ºÉ½"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	picture = L4000162
+	add_trait = defensive_doctrine
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CSY (4000163)
+4001138 = {
+	name = "Ô¬ÇìÈÙ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	add_trait = offensive_doctrine
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CSY (4000164)
+4001139 = {
+	name = "Áõ´º·½"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 0.00
+	add_trait = fortress_buster
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CSY (4000165)
+4001140 = {
+	name = "»Æ´¿ÁÒ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	add_trait = offensive_doctrine
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CSY (4000166)
+4001141 = {
+	name = "ÑîÎ¬Ô«"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CSY (4000167)
+4001142 = {
+	name = "Öì´ó´¿"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	picture = L4000167
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CSY (4000168)
+4001143 = {
+	name = "ÎÀ¾°ÁÖ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	picture = L4000168
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CJC (50004)
+4001144 = {
+	name = "ÕÅ×ÔÖÒ"
+	country = CHI
+	type = land
+	skill = 3
+	max_skill = 5
+	add_trait = sincere_seeker
+	add_trait = serious_general
+	loyalty = 0.00
+	picture = L50004
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CJC (50272)
+4001145 = {
+	name = "ËÎÕÜÔª"
+	country = CHI
+	type = land
+	skill = 3
+	max_skill = 6
+	loyalty = 0.00
+	picture = L50272
+	add_trait = serious_general
+	add_trait = logistics_wizard
+	history = {
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 2 }
+		1946.1.1 = { rank = 3 }
+		1946.1.1 = { rank = 4 }
+	}
+}
+# merged from CJC (50293)
+4001146 = {
+	name = "ÇØµÂ´¿"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 4
+	loyalty = 0.00
+	picture = L50293
+	add_trait = old_guard
+	history = {
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 2 }
+	}
+}
+# merged from CJC (50301)
+4001147 = {
+	name = "Ù¡÷ë¸ó"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 5
+	loyalty = 0.00
+	picture = L50301
+	add_trait = defense_army
+	add_trait = sincere_seeker
+	history = {
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 2 }
+	}
+}
+# merged from CJC (50013)
+4001148 = {
+	name = "ÕÅ¿ËÏÀ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	picture = L50013
+	add_trait = fortress_buster
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CJC (50080)
+4001149 = {
+	name = "·ëÖÎ°²"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 4
+	loyalty = 0.00
+	picture = L50080
+	add_trait = defensive_doctrine
+	add_trait = offensive_doctrine
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CJC (50090)
+4001150 = {
+	name = "ºÎ»ùãã"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 4
+	loyalty = 0.00
+	picture = L50090
+	add_trait = defensive_doctrine
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CJC (50045)
+4001151 = {
+	name = "¼ªÐÇÎÄ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 4
+	loyalty = 0.00
+	picture = L50045
+	add_trait = trickster
+	add_trait = defensive_doctrine
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CJC (50027)
+4001152 = {
+	name = "ÕÔµÇÓí"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 5
+	loyalty = 0.00
+	picture = L50027
+	add_trait = defense_army
+	add_trait = sincere_seeker
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CJC (50209)
+4001153 = {
+	name = "ÁõÈêÃ÷"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 5
+	loyalty = 0.00
+	picture = L50209
+	add_trait = winter_specialist
+	add_trait = offensive_doctrine
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CJC (50260)
+4001154 = {
+	name = "Ê¯ÓÑÈý"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	picture = L50260
+	add_trait = old_guard
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CJC (50147)
+4001155 = {
+	name = "¸ßÊ÷Ñ«"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 4
+	loyalty = 0.00
+	picture = L50147
+	add_trait = sincere_seeker
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CJC (4000141)
+4001156 = {
+	name = "Áõ×ÔÕä"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 4
+	add_trait = defensive_doctrine
+	loyalty = 0.00
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CJC (4000142)
+4001157 = {
+	name = "ÁõÕñÈý"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	add_trait = offensive_doctrine
+	loyalty = 0.00
+	picture = L4000142
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CJC (4000143)
+4001158 = {
+	name = "ÈîÐþÎä"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	add_trait = offensive_doctrine
+	loyalty = 0.00
+	picture = L4000143
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CJC (4000144)
+4001159 = {
+	name = "Ö£´óÕÂ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	picture = L4000144
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CSD (50087)
+4001160 = {
+	name = "º«¸´Çþ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 0.00
+	picture = L50087
+	add_trait = old_guard
+	history = {
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 2 }
+	}
+}
+# merged from CSD (4000134)
+4001161 = {
+	name = "ËïÍ©Ýæ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	add_trait = defensive_doctrine
+	loyalty = 0.00
+	picture = L50269
+	history = {
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 2 }
+	}
+}
+# merged from CSD (4000135)
+4001162 = {
+	name = "Õ¹ÊéÌÃ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	add_trait = offensive_doctrine
+	loyalty = 0.00
+	picture = L4000135
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CSD (4000136)
+4001163 = {
+	name = "²Ü¸£ÁÖ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 0.00
+	picture = L4000136
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CSD (4000137)
+4001164 = {
+	name = "Îâ»¯ÎÄ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 0.00
+	picture = L4000137
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CSD (4000138)
+4001165 = {
+	name = "¹ÈÁ¼Ãñ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 0.00
+	picture = L4000138
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CSD (4000139)
+4001166 = {
+	name = "ÀîººÕÂ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 0.00
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CSD (4000140)
+4001167 = {
+	name = "·¶ÖþÏÈ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	add_trait = sincere_seeker
+	loyalty = 0.00
+	picture = L4000140
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CYN (4000754)
+4001168 = {
+	name = "Ñîºê¹â"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 3
+	loyalty = 0.00
+	picture = L4000754
+	history = {
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 2 }
+	}
+}
+# merged from CYN (4000755)
+4001169 = {
+	name = "ÀîÎÄ±ò"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 0.00
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CYN (4000756)
+4001170 = {
+	name = "ÕÅÓëÈÊ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 0.00
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CYN (4000757)
+4001171 = {
+	name = "ÑîÃÏÐÛ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 0.00
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CYN (4000762)
+4001172 = {
+	name = "ÁºµÃ¿ü"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 2
+	loyalty = 0.00
+	history = {
+		1946.1.1 = { rank = 1 }
+	}
+}
+# merged from CYN (4000101)
+4001173 = {
+
+	name = "ÁúÔÆ"
+
+	country = CHI
+	type = land
+
+	skill = 1
+	max_skill = 3
+	loyalty = 1.00
+
+	picture = L4000101
+	add_trait = logistics_wizard
+	add_trait = serious_general
+	history = {
+
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 2 }
+
+		1946.1.1 = { rank = 3 }
+
+		1946.1.1 = { rank = 4 }
+
+	}
+
+}
+# merged from CYN (4000102)
+4001174 = {
+
+	name = "Â¬ºº"
+
+	country = CHI
+	type = land
+
+	skill = 0
+	max_skill = 2
+	loyalty = 1.00
+
+	picture = L4000102
+	add_trait = tactical_genius
+	add_trait = defensive_doctrine
+	history = {
+
+		1946.1.1 = { rank = 1 }
+
+	}
+
+}
+# merged from CYN (4000103)
+4001175 = {
+
+	name = "ÔøÔóÉú"
+
+	country = CHI
+	type = land
+
+	skill = 0
+	max_skill = 3
+	loyalty = 1.00
+
+	picture = L4000103
+	history = {
+
+		1946.1.1 = { rank = 1 }
+
+	}
+
+}
+# merged from CYN (4000104)
+4001176 = {
+
+	name = "Ëï¶É"
+
+	country = CHI
+	type = land
+
+	skill = 1
+	max_skill = 2
+	loyalty = 1.00
+
+	picture = L4000104
+	history = {
+
+		1946.1.1 = { rank = 1 }
+
+	}
+
+}
+# merged from CYN (50320)
+4001177 = {
+
+	name = "ÌÆ»´Ô´"
+
+	country = CHI
+	type = land
+
+	skill = 1
+	max_skill = 3
+	loyalty = 1.00
+
+	picture = L4000105
+	add_trait = defensive_doctrine
+	history = {
+
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 2 }
+		1946.1.1 = { rank = 3 }
+
+	}
+
+}
+# merged from CYN (4000106)
+4001178 = {
+
+	name = "Íõ¼×±¾"
+
+	country = CHI
+	type = land
+
+	skill = 0
+	max_skill = 4
+	loyalty = 1.00
+
+	picture = L4000106
+	add_trait = defensive_doctrine
+	add_trait = offensive_doctrine
+	history = {
+
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 2 }
+
+	}
+
+}
+# merged from CYN (50297)
+4001179 = {
+
+	name = "´çÐÔÆæ"
+
+	country = CHI
+	type = land
+
+	skill = 0
+	max_skill = 4
+	loyalty = 1.00
+
+	picture = L4000107
+	add_trait = defensive_doctrine
+	history = {
+
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 2 }
+
+	}
+
+}
+# merged from CYN (4000108)
+4001180 = {
+
+	name = "ÕÅ³å"
+
+	country = CHI
+	type = land
+
+	skill = 1
+	max_skill = 3
+	loyalty = 1.00
+
+	picture = L4000108
+	add_trait = logistics_wizard
+	add_trait = sincere_seeker
+	history = {
+
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 2 }
+
+	}
+
+}
+# merged from CYN (4000109)
+4001181 = {
+
+	name = "Â³µÀÔ´"
+
+	country = CHI
+	type = land
+
+	skill = 1
+	max_skill = 4
+	loyalty = 1.00
+
+	picture = L4000109
+	add_trait = offensive_doctrine
+	history = {
+
+		1946.1.1 = { rank = 1 }
+
+	}
+
+}
+# merged from CYN (4000110)
+4001182 = {
+
+	name = "°²¶÷äß"
+
+	country = CHI
+	type = land
+
+	skill = 0
+	max_skill = 3
+	loyalty = 1.00
+
+	picture = L4000110
+	history = {
+
+		1946.1.1 = { rank = 1 }
+
+	}
+
+}
+# merged from CYN (4000111)
+4001183 = {
+
+	name = "¸ßÒñ»±"
+
+	country = CHI
+	type = land
+
+	skill = 0
+	max_skill = 3
+	loyalty = 1.00
+
+	picture = L4000111
+	add_trait = defensive_doctrine
+	history = {
+
+		1946.1.1 = { rank = 1 }
+
+	}
+
+}
+# merged from CYN (4000112)
+4001184 = {
+
+	name = "ÖÜÔª"
+
+	country = CHI
+	type = land
+
+	skill = 0
+	max_skill = 3
+	loyalty = 1.00
+
+	picture = L4000112
+	add_trait = defensive_doctrine
+	history = {
+
+		1946.1.1 = { rank = 1 }
+
+	}
+
+}
+# merged from CYN (4000113)
+4001185 = {
+
+	name = "Óà½¨Ñ«"
+
+	country = CHI
+	type = land
+
+	skill = 0
+	max_skill = 3
+	loyalty = 1.00
+
+	picture = L4000113
+	add_trait = offensive_doctrine
+	add_trait = defensive_doctrine
+	history = {
+
+		1946.1.1 = { rank = 1 }
+
+	}
+
+}
+# merged from CYN (4000114)
+4001186 = {
+
+	name = "Ïô±¾Ôª"
+
+	country = CHI
+	type = land
+
+	skill = 0
+	max_skill = 2
+	loyalty = 1.00
+
+	picture = L4000114
+	history = {
+
+		1946.1.1 = { rank = 1 }
+
+	}
+
+}
+# merged from CYN (4000115)
+4001187 = {
+
+	name = "ÀîÊÀÁú"
+
+	country = CHI
+	type = land
+
+	skill = 0
+	max_skill = 2
+	loyalty = 1.00
+
+	picture = L4000115
+	history = {
+
+		1946.1.1 = { rank = 1 }
+
+	}
+
+}
+# merged from CYN (4000116)
+4001188 = {
+
+	name = "ÔøÍòïñ"
+
+	country = CHI
+	type = land
+
+	skill = 0
+	max_skill = 2
+	loyalty = 1.00
+
+	picture = L4000116
+	history = {
+
+		1946.1.1 = { rank = 1 }
+
+	}
+
+}
+# merged from CNM (50235)
+4001189 = {
+
+	name = "ÂíºèåÓ"
+
+	country = CHI
+	type = land
+
+	skill = 2
+	max_skill = 5
+	loyalty = 1.00
+
+	picture = L50235
+	add_trait = old_guard
+	history = {
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 2 }
+
+	}
+
+}
+# merged from CNM (4000169)
+4001190 = {
+
+	name = "Âí¹â×Ú"
+
+	country = CHI
+	type = land
+
+	skill = 0
+	max_skill = 2
+	loyalty = 1.00
+
+	picture = L4000169
+	add_trait = old_guard
+	history = {
+
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 1 }
+
+	}
+
+}
+# merged from CNM (4000170)
+4001191 = {
+
+	name = "Âí±¦ÁÕ"
+
+	country = CHI
+	type = land
+
+	skill = 0
+	max_skill = 3
+	loyalty = 1.00
+
+	picture = L4000170
+	add_trait = offensive_doctrine
+	history = {
+
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 1 }
+	}
+
+}
+# merged from CNM (4000171)
+4001192 = {
+
+	name = "Â¬ÖÒÁ¼"
+
+	country = CHI
+	type = land
+
+	skill = 0
+	max_skill = 3
+	loyalty = 1.00
+
+	picture = L4000171
+	add_trait = defensive_doctrine
+	history = {
+
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 2 }
+
+	}
+
+}
+# merged from CNM (4000172)
+4001193 = {
+
+	name = "Âí¶Ø¾²"
+
+	country = CHI
+	type = land
+
+	skill = 0
+	max_skill = 3
+	loyalty = 1.00
+
+	picture = L4000172
+	add_trait = offensive_doctrine
+	history = {
+
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 2 }
+
+	}
+
+}
+# merged from CNM (50236)
+4001194 = {
+
+	name = "Âíºè±ö"
+
+	country = CHI
+	type = land
+
+	skill = 0
+
+	max_skill = 3
+
+	loyalty = 0.00
+
+	picture = L50236
+	history = {
+
+		1946.1.1 = { rank = 1 }
+
+		1946.1.1 = { rank = 2 }
+
+		1946.1.1 = { rank = 0 }
+
+	}
+
+}
+# merged from CNM (4000173)
+4001195 = {
+
+	name = "ÂíÈ«Á¼"
+
+	country = CHI
+	type = land
+
+	skill = 0
+
+	max_skill = 3
+
+	loyalty = 0.00
+
+	picture = L4000173
+	history = {
+
+		1946.1.1 = { rank = 1 }
+
+		1946.1.1 = { rank = 2 }
+		1946.1.1 = { rank = 3 }
+
+	}
+
+}
+# merged from CQM (50237)
+4001196 = {
+
+	name = "Âí²½·¼"
+
+	country = CHI
+	type = land
+
+	skill = 0
+
+	max_skill = 3
+
+	loyalty = 0.00
+
+	picture = L50237
+
+	add_trait = defensive_doctrine
+	history = {
+
+		1946.1.1 = { rank = 1 }
+
+		1946.1.1 = { rank = 2 }
+
+		1946.1.1 = { rank = 0 }
+
+	}
+
+}
+# merged from CQM (4000174)
+4001197 = {
+
+	name = "ÂíÔªÏé"
+
+	country = CHI
+	type = land
+
+	skill = 0
+	max_skill = 2
+	loyalty = 1.00
+
+	picture = L4000174
+	history = {
+
+		1946.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 1 }
+
+	}
+
+}
+# merged from CQM (504007)
+4001198 = {
+
+	name = "Âí²½Çà"
+
+	country = CHI
+	type = land
+
+	skill = 1
+
+	max_skill = 2
+
+	loyalty = 1.00
+
+	picture = L504007
+
+	add_trait = defensive_doctrine
+	history = {
+
+		1946.1.1 = { rank = 1 }
+
+		1946.1.1 = { rank = 2 }
+
+		1946.1.1 = { rank = 3 }
+
+	}
+
+}
+# merged from CQM (4000175)
+4001199 = {
+
+	name = "Âí±üÖÒ"
+
+	country = CHI
+	type = land
+
+	skill = 1
+
+	max_skill = 3
+	loyalty = 1.00
+
+	picture = L4000175
+	add_trait = defensive_doctrine
+	history = {
+
+		1946.1.1 = { rank = 1 }
+
+		1946.1.1 = { rank = 1 }
+
+	}
+
+}
+# merged from CQM (4000176)
+4001200 = {
+
+	name = "Âí³ÊÏé"
+
+	country = CHI
+	type = land
+
+	skill = 0
+	max_skill = 2
+
+	loyalty = 1.00
+
+	picture = L4000176
+	add_trait = defensive_doctrine
+	history = {
+
+		1946.1.1 = { rank = 2 }
+
+		1946.1.1 = { rank = 3 }
+
+	}
+
+}
+# merged from CQM (4000177)
+4001201 = {
+
+	name = "Âí³ÉÏÍ"
+
+	country = CHI
+	type = land
+
+	skill = 0
+	max_skill = 2
+
+	loyalty = 1.00
+
+	picture = L4000177
+	history = {
+
+		1946.1.1 = { rank = 1 }
+
+		1946.1.1 = { rank = 1 }
+
+	}
+
+}
+# merged from CQM (4000178)
+4001202 = {
+
+	name = "Âí±ë"
+
+	country = CHI
+	type = land
+
+	skill = 2
+	max_skill = 4
+	loyalty = 1.00
+
+	picture = L4000178
+	add_trait = defensive_doctrine
+	add_trait = trickster
+	history = {
+
+		1946.1.1 = { rank = 1 }
+
+		1946.1.1 = { rank = 2 }
+
+	}
+
+}
+# merged from CQM (4000179)
+4001203 = {
+
+	name = "ÂíÂ»"
+
+	country = CHI
+	type = land
+
+	skill = 1
+
+	max_skill = 3
+	loyalty = 1.00
+
+	picture = L4000179
+	add_trait = trickster
+	history = {
+
+		1946.1.1 = { rank = 1 }
+
+		1946.1.1 = { rank = 2 }
+
+	}
+
+}
+# merged from CQM (4000180)
+4001204 = {
+
+	name = "º«Æð¹¦"
+
+	country = CHI
+	type = land
+
+	skill = 0
+	max_skill = 2
+
+	loyalty = 1.00
+
+	picture = L4000180
+	history = {
+
+		1946.1.1 = { rank = 1 }
+
+		1946.1.1 = { rank = 2 }
+
+	}
+
+}
+# merged from CQM (4000181)
+4001205 = {
+
+	name = "Âí²½öÇ"
+
+	country = CHI
+	type = land
+
+	skill = 0
+	max_skill = 2
+
+	loyalty = 1.00
+
+	picture = L4000181
+	history = {
+
+		1946.1.1 = { rank = 1 }
+
+		1946.1.1 = { rank = 1 }
+
+	}
+
+}
+# merged from CQM (4000182)
+4001206 = {
+
+	name = "ÕÔËì"
+
+	country = CHI
+	type = land
+
+	skill = 1
+
+	max_skill = 2
+
+	loyalty = 1.00
+
+	picture = L4000182
+	history = {
+
+		1946.1.1 = { rank = 1 }
+
+		1946.1.1 = { rank = 1 }
+
+	}
+
+}
+# merged from CQM (4000183)
+4001207 = {
+
+	name = "ÂíÈ«Òå"
+
+	country = CHI
+	type = land
+
+	skill = 1
+
+	max_skill = 2
+
+	loyalty = 1.00
+
+	picture = L4000183
+	history = {
+
+		1946.1.1 = { rank = 1 }
+
+		1946.1.1 = { rank = 1 }
+
+	}
+
+}
+
+4001208 = {
+	name = "ÖÓ±ò"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 6
+	loyalty = 1.00
+	picture = L50000
+	add_trait = offensive_doctrine
+	history = {
+		1936.1.1 = { rank = 1 }
+		1942.1.1 = { rank = 2 }
+		1948.1.1 = { rank = 3 }
+		1960.1.1 = { rank = 0 }
+	}
+}
+
+4001209 = {
+	name = "Ê¯¾õ"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 6
+	loyalty = 1.00
+	picture = L50000
+	add_trait = defensive_doctrine
+	history = {
+		1936.1.1 = { rank = 1 }
+		1945.1.1 = { rank = 2 }
+		1949.1.1 = { rank = 3 }
+		1960.1.1 = { rank = 0 }
+	}
+}
+
+4001210 = {
+	name = "ÁõÓñÕÂ"
+	country = CHI
+	type = land
+	skill = 3
+	max_skill = 7
+	loyalty = 1.00
+	picture = L50000
+	add_trait = offensive_doctrine
+	add_trait = trickster
+	history = {
+		1939.1.1 = { rank = 1 }
+		1948.1.1 = { rank = 2 }
+		1960.1.1 = { rank = 0 }
+	}
+}
+
+4001211 = {
+	name = "³Â¿Ë·Ç"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 6
+	loyalty = 1.00
+	picture = L50000
+	add_trait = defensive_doctrine
+	history = {
+		1944.1.1 = { rank = 1 }
+		1948.1.1 = { rank = 2 }
+		1949.1.1 = { rank = 3 }
+		1960.1.1 = { rank = 0 }
+	}
+}
+
+4001212 = {
+	name = "ãÚººå¹"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 6
+	loyalty = 1.00
+	picture = L50000
+	add_trait = commando
+	history = {
+		1937.1.1 = { rank = 1 }
+		1944.1.1 = { rank = 2 }
+		1960.1.1 = { rank = 0 }
+	}
+}
+
+4001213 = {
+	name = "ÅËÔ£À¥"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 6
+	loyalty = 1.00
+	picture = L50000
+	add_trait = offensive_doctrine
+	history = {
+		1944.1.1 = { rank = 1 }
+		1947.1.1 = { rank = 2 }
+		1960.1.1 = { rank = 0 }
+	}
+}
+
+4001214 = {
+	name = "ÁÖ×ñ"
+	country = CHI
+	type = sea
+	skill = 2
+	max_skill = 6
+	loyalty = 1.00
+	picture = L50000
+	add_trait = spotter
+	history = {
+		1937.1.1 = { rank = 1 }
+		1948.1.1 = { rank = 2 }
+		1960.1.1 = { rank = 0 }
+	}
+}
+
+4001215 = {
+	name = "ÍõÊåÃú"
+	country = CHI
+	type = air
+	skill = 3
+	max_skill = 7
+	loyalty = 1.00
+	picture = L50000
+	add_trait = superior_air_tactician
+	history = {
+		1938.1.1 = { rank = 1 }
+		1946.1.1 = { rank = 2 }
+		1960.1.1 = { rank = 0 }
+	}
+}
+
+4001216 = {
+	name = "ÑÖº£ÎÄ"
+	country = CHI
+	type = air
+	skill = 2
+	max_skill = 6
+	loyalty = 1.00
+	picture = L50000
+	add_trait = tank_buster
+	history = {
+		1937.1.1 = { rank = 1 }
+		1960.1.1 = { rank = 0 }
+	}
+}
+
+4001217 = {
+	name = "Éò³ç»å"
+	country = CHI
+	type = air
+	skill = 2
+	max_skill = 6
+	loyalty = 1.00
+	picture = L50000
+	add_trait = fleet_destroyer
+	history = {
+		1937.1.1 = { rank = 1 }
+		1960.1.1 = { rank = 0 }
+	}
+}
+
+4001218 = {
+	name = "³Â»³Ãñ"
+	country = CHI
+	type = air
+	skill = 3
+	max_skill = 7
+	loyalty = 1.00
+	picture = L50000
+	add_trait = superior_air_tactician
+	history = {
+		1937.1.1 = { rank = 1 }
+		1960.1.1 = { rank = 0 }
+	}
+}
+4001219 = {
+	name = "ÎºÕüÃñ"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 5
+	loyalty = 1.00
+	picture = CHCL0005
+	add_trait = mao_army_4
+	add_trait = zhude_thought
+	history = {
+		1936.1.1 = { rank = 2 }
+		1960.1.1 = { rank = 0 }
+	}
+}
+4001220 = {
+	name = "Ñî¾¸Óî"
+	country = CHI
+	type = land
+	skill = 3
+	max_skill = 6
+	loyalty = 1.00
+	picture = CHCL0004
+	add_trait = winter_specialist
+	add_trait = mao_army_1
+	history = {
+		1936.1.1 = { rank = 1 }
+		1960.1.1 = { rank = 0 }
+	}
+}
+4001221 = {
+	name = "ÍõµÂÌ©"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 5
+	loyalty = 1.00
+	picture = L50000
+	add_trait = winter_specialist
+	history = {
+		1936.1.1 = { rank = 1 }
+		1960.1.1 = { rank = 0 }
+	}
+}
+4001222 = {
+	name = "ÕÔÉÐÖ¾"
+	country = CHI
+	type = land
+	skill = 3
+	max_skill = 6
+	loyalty = 1.00
+	picture = CHCL0002
+	add_trait = winter_specialist
+	add_trait = mao_army_7
+	add_trait = zhude_thought
+	history = {
+		1936.1.1 = { rank = 1 }
+		1960.1.1 = { rank = 0 }
+	}
+}
+4001223 = {
+	name = "ÀîÕ×÷ë"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 5
+	loyalty = 1.00
+	picture = CHCL0006
+	add_trait = winter_specialist
+	add_trait = mao_army_4
+	history = {
+		1936.1.1 = { rank = 1 }
+		1960.1.1 = { rank = 0 }
+	}
+}
+4001224 = {
+	name = "ÐíºàÖ²"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 4
+	loyalty = 1.00
+	picture = L50000
+	add_trait = winter_specialist
+	history = {
+		1936.1.1 = { rank = 1 }
+		1960.1.1 = { rank = 0 }
+	}
+}
+4001225 = {
+	name = "ÀîÑÓÂ»"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 4
+	loyalty = 1.00
+	picture = CHCL0007
+	add_trait = mao_army_3
+	history = {
+		1936.1.1 = { rank = 1 }
+		1960.1.1 = { rank = 0 }
+	}
+}
+4001226 = {
+	name = "ÖÜ±£ÖÐ"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 5
+	loyalty = 1.00
+	picture = CHCL0008
+	add_trait = trickster
+	add_trait = mao_army_6
+	history = {
+		1936.1.1 = { rank = 1 }
+		1960.1.1 = { rank = 0 }
+	}
+}
+4001227 = {
+	name = "ÏÄÔÆ½Ü"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 5
+	loyalty = 1.00
+	picture = CHCL0009
+	add_trait = winter_specialist
+	add_trait = sincere_seeker
+	history = {
+		1936.1.1 = { rank = 1 }
+		1960.1.1 = { rank = 0 }
+	}
+}
+4001228 = {
+	name = "³ÂÈÙ¾Ã"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 4
+	loyalty = 1.00
+	picture = CHCL0010
+	add_trait = zhude_thought
+	history = {
+		1936.1.1 = { rank = 1 }
+		1960.1.1 = { rank = 0 }
+	}
+}
+4001229 = {
+	name = "Ð»ÎÄ¶«"
+	country = CHI
+	type = land
+	skill = 0
+	max_skill = 3
+	loyalty = 1.00
+	picture = CHCL0011
+	history = {
+		1936.1.1 = { rank = 1 }
+		1960.1.1 = { rank = 0 }
+	}
+}
+4001230 = {
+	name = "Àî»ªÌÃ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 3
+	loyalty = 1.00
+	picture = L50000
+	history = {
+		1936.1.1 = { rank = 1 }
+		1960.1.1 = { rank = 0 }
+	}
+}
+4001231 = {
+	name = "ÍôÑÅ³¼"
+	country = CHI
+	type = land
+	skill = 2
+	max_skill = 4
+	loyalty = 1.00
+	picture = CHCL0012
+	add_trait = mao_army_5
+	add_trait = sincere_seeker
+	history = {
+		1936.1.1 = { rank = 1 }
+		1960.1.1 = { rank = 0 }
+	}
+}
+4001232 = {
+	name = "ÆîÖÂÖÐ"
+	country = CHI
+	type = land
+	skill = 1
+	max_skill = 4
+	loyalty = 1.00
+	picture = CHCL0013
+	add_trait = mao_army_6
+	add_trait = winter_specialist
+	history = {
+		1936.1.1 = { rank = 1 }
+		1960.1.1 = { rank = 0 }
 	}
 }

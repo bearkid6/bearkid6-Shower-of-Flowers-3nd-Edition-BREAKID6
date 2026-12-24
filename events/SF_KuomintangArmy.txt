@@ -2,19 +2,19 @@
 #   国府新军事件组   #
 ######################
 #青年军
-country_event = {
-	id = 1000064
-	is_triggered_only = yes
-	title = "CHI_Event_1000064"
-	subtitle = "CHI_Event_1000064_subtitle"
-	desc = "CHI_Event_1000064_desc"
-	picture = "CHI_Flag"
-	option = {
-		name = "CHI_Event_1000064_option"
-		load_oob = "CHI_1.txt"
-		ai_chance = { factor = 100 }
-	}
-}
+# country_event = {
+# 	id = 1000064
+# 	is_triggered_only = yes
+# 	title = "CHI_Event_1000064"
+# 	subtitle = "CHI_Event_1000064_subtitle"
+# 	desc = "CHI_Event_1000064_desc"
+# 	picture = "CHI_Flag"
+# 	option = {
+# 		name = "CHI_Event_1000064_option"
+# 		load_oob = "CHI_1.txt"
+# 		ai_chance = { factor = 100 }
+# 	}
+# }
 #远征军
 country_event = {
 	id = 1000065

@@ -66,7 +66,6 @@ country_event = {
 	picture = "CHI_event"
 	option = {
 		name = "中国还是有希望的！"
-                country_event = 1552		
                 7519 = { industry = 1 }              
                 7530 = { industry = 1 }
                 9415 = { industry = 1 }

@@ -1,7 +1,7 @@
 partisan_bergsjaeger = {
 	type = land
 	sprite = Infantry
-	usable_by = { CHC }
+	usable_by = { CHC CHI }
 	unit_group = infantry_unit_type
 	can_paradrop = yes
 	
